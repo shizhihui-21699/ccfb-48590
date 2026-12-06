@@ -1,0 +1,375 @@
+{
+  "name": "2024 年春季催青排程",
+  "varieties": [
+    {
+      "name": "苏蚕5号",
+      "voltism": "二化",
+      "leaf_kg_per_sheet": 0.32,
+      "temps": {
+        "early": 24.0,
+        "middle": 25.0,
+        "eye": 25.5,
+        "blue": 25.0
+      },
+      "durations": {
+        "early": 4,
+        "middle": 3,
+        "eye": 2,
+        "blue": 2
+      }
+    },
+    {
+      "name": "苏蚕6号",
+      "voltism": "二化",
+      "leaf_kg_per_sheet": 0.35,
+      "temps": {
+        "early": 23.5,
+        "middle": 24.5,
+        "eye": 25.5,
+        "blue": 25.0
+      },
+      "durations": {
+        "early": 5,
+        "middle": 3,
+        "eye": 2,
+        "blue": 2
+      }
+    },
+    {
+      "name": "871×872",
+      "voltism": "二化",
+      "leaf_kg_per_sheet": 0.34,
+      "temps": {
+        "early": 24.0,
+        "middle": 25.0,
+        "eye": 25.5,
+        "blue": 25.0
+      },
+      "durations": {
+        "early": 4,
+        "middle": 3,
+        "eye": 2,
+        "blue": 2
+      }
+    },
+    {
+      "name": "湘晖×7532",
+      "voltism": "一化",
+      "leaf_kg_per_sheet": 0.3,
+      "temps": {
+        "early": 23.0,
+        "middle": 24.0,
+        "eye": 24.0,
+        "blue": 24.0
+      },
+      "durations": {
+        "early": 5,
+        "middle": 4,
+        "eye": 2,
+        "blue": 2
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "A",
+      "name": "一号室",
+      "capacity_sheets": 900,
+      "lead_hours": 8,
+      "reset_days": 1
+    },
+    {
+      "id": "B",
+      "name": "二号室",
+      "capacity_sheets": 800,
+      "lead_hours": 8,
+      "reset_days": 1
+    },
+    {
+      "id": "C",
+      "name": "三号室",
+      "capacity_sheets": 600,
+      "lead_hours": 12,
+      "reset_days": 1
+    }
+  ],
+  "plots": [
+    {
+      "id": "P1",
+      "name": "城南乡",
+      "peak_leaf_kg": 900,
+      "receive_cap_sheets": 420,
+      "leaf_samples": [
+        {
+          "day": "2024-04-01",
+          "tender": 0.18
+        },
+        {
+          "day": "2024-04-06",
+          "tender": 0.3
+        },
+        {
+          "day": "2024-04-11",
+          "tender": 0.48
+        },
+        {
+          "day": "2024-04-16",
+          "tender": 0.66
+        },
+        {
+          "day": "2024-04-20",
+          "tender": 0.8
+        },
+        {
+          "day": "2024-04-23",
+          "tender": 0.92
+        },
+        {
+          "day": "2024-04-27",
+          "tender": 0.99
+        },
+        {
+          "day": "2024-05-01",
+          "tender": 0.97
+        },
+        {
+          "day": "2024-05-06",
+          "tender": 0.88
+        },
+        {
+          "day": "2024-05-11",
+          "tender": 0.76
+        },
+        {
+          "day": "2024-05-16",
+          "tender": 0.62
+        },
+        {
+          "day": "2024-05-21",
+          "tender": 0.48
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "河东乡",
+      "peak_leaf_kg": 700,
+      "receive_cap_sheets": 330,
+      "leaf_samples": [
+        {
+          "day": "2024-04-01",
+          "tender": 0.22
+        },
+        {
+          "day": "2024-04-06",
+          "tender": 0.36
+        },
+        {
+          "day": "2024-04-11",
+          "tender": 0.55
+        },
+        {
+          "day": "2024-04-16",
+          "tender": 0.74
+        },
+        {
+          "day": "2024-04-20",
+          "tender": 0.88
+        },
+        {
+          "day": "2024-04-25",
+          "tender": 0.96
+        },
+        {
+          "day": "2024-04-29",
+          "tender": 0.98
+        },
+        {
+          "day": "2024-05-04",
+          "tender": 0.9
+        },
+        {
+          "day": "2024-05-09",
+          "tender": 0.78
+        },
+        {
+          "day": "2024-05-14",
+          "tender": 0.66
+        },
+        {
+          "day": "2024-05-19",
+          "tender": 0.52
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "西塘乡",
+      "peak_leaf_kg": 450,
+      "receive_cap_sheets": 220,
+      "leaf_samples": [
+        {
+          "day": "2024-04-01",
+          "tender": 0.12
+        },
+        {
+          "day": "2024-04-07",
+          "tender": 0.24
+        },
+        {
+          "day": "2024-04-13",
+          "tender": 0.4
+        },
+        {
+          "day": "2024-04-19",
+          "tender": 0.58
+        },
+        {
+          "day": "2024-04-25",
+          "tender": 0.74
+        },
+        {
+          "day": "2024-04-30",
+          "tender": 0.86
+        },
+        {
+          "day": "2024-05-04",
+          "tender": 0.94
+        },
+        {
+          "day": "2024-05-09",
+          "tender": 0.9
+        },
+        {
+          "day": "2024-05-14",
+          "tender": 0.8
+        },
+        {
+          "day": "2024-05-19",
+          "tender": 0.66
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "北山乡",
+      "peak_leaf_kg": 800,
+      "receive_cap_sheets": 380,
+      "leaf_samples": [
+        {
+          "day": "2024-04-01",
+          "tender": 0.2
+        },
+        {
+          "day": "2024-04-06",
+          "tender": 0.33
+        },
+        {
+          "day": "2024-04-11",
+          "tender": 0.5
+        },
+        {
+          "day": "2024-04-16",
+          "tender": 0.7
+        },
+        {
+          "day": "2024-04-20",
+          "tender": 0.85
+        },
+        {
+          "day": "2024-04-24",
+          "tender": 0.95
+        },
+        {
+          "day": "2024-04-28",
+          "tender": 0.99
+        },
+        {
+          "day": "2024-05-03",
+          "tender": 0.93
+        },
+        {
+          "day": "2024-05-08",
+          "tender": 0.82
+        },
+        {
+          "day": "2024-05-13",
+          "tender": 0.7
+        },
+        {
+          "day": "2024-05-18",
+          "tender": 0.56
+        }
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "variety": "苏蚕5号",
+      "sheets": 380,
+      "outdate": "2024-04-08",
+      "plot": "P1",
+      "priority": 3,
+      "note": "城南首批,占先"
+    },
+    {
+      "id": "B02",
+      "variety": "苏蚕6号",
+      "sheets": 300,
+      "outdate": "2024-04-09",
+      "plot": "P2",
+      "priority": 2
+    },
+    {
+      "id": "B03",
+      "variety": "871×872",
+      "sheets": 260,
+      "outdate": "2024-04-09",
+      "plot": "P3",
+      "priority": 2
+    },
+    {
+      "id": "B04",
+      "variety": "苏蚕5号",
+      "sheets": 340,
+      "outdate": "2024-04-11",
+      "plot": "P4",
+      "priority": 3
+    },
+    {
+      "id": "B05",
+      "variety": "苏蚕6号",
+      "sheets": 260,
+      "outdate": "2024-04-12",
+      "plot": "P1",
+      "priority": 1
+    },
+    {
+      "id": "B06",
+      "variety": "湘晖×7532",
+      "sheets": 240,
+      "outdate": "2024-04-13",
+      "plot": "P2",
+      "priority": 1,
+      "note": "一化品种,可稍缓"
+    },
+    {
+      "id": "B07",
+      "variety": "苏蚕5号",
+      "sheets": 180,
+      "outdate": "2024-04-14",
+      "plot": "P3",
+      "priority": 4,
+      "note": "种场指令:不得延期"
+    },
+    {
+      "id": "B08",
+      "variety": "871×872",
+      "sheets": 220,
+      "outdate": "2024-04-15",
+      "plot": "P4",
+      "priority": 2
+    }
+  ]
+}
